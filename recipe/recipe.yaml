@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: ovld
-  version: "0.5.17"
+  version: "0.5.18"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/ovld-${{ version }}.tar.gz
-  sha256: f95c17d1ec12ceaac129193e15dec9e67116e3fff88664d9890c1a0f6ccb87e6
+  sha256: 60a92b85f2b961cafe2987adc53e64bd13bd5a82c0a4b0689e3efe173d399cd9
 
 build:
   number: 0
